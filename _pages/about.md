@@ -10,23 +10,23 @@ redirect_from:
 
 # About Me
 
-I am a senior systems scientist at UCL Bartlett. I work on the system boundaries of decisions in net zero, housing and health. I use participatory modelling and dynamic simulations to support decision makers, and work with housing associations and policymakers across the UK, at local, regional and national scales. My research uses systems thinking and facilitated modelling to identify the co-benefits, trade-offs, and leverage points of net-zero policy, with a focus on climate-health equity, water governance, and urban regeneration.
+I am a senior systems scientist at UCL Bartlett. I work on the system boundaries of decisions in net zero, housing and health. I use participatory modelling and dynamic simulations to support decision makers, and work with housing associations and policymakers across the UK, at local, regional and national scales. My research uses systems thinking and facilitated modelling to identify the co-benefits, trade-offs, and leverage points of net-zero policy, with a focus on climate-health equity, water governance, and urban regeneration. Partners include the Climate Change Committee, the Department for Energy Security and Net Zero, and the Greater Manchester Combined Authority.
 
 ## Current Work
 
 I am currently working on system boundaries and confidence in large systems maps, fuel poverty and health equity in net zero housing, and computational network analysis for environmental health equity. I welcome chats with anyone working in these areas.
 
 ## Recognition & Leadership
-- **Fellow of the Higher Education Academy** (FHEA, 2026)
 - **Honourable Mention, Early Career Health Paper Award**, International System Dynamics Conference (2026)
 - **Bartlett Early Career Research Award**, Bartlett Faculty of the Built Environment (University College London, 2026)
+- **Best Poster Award**, International System Dynamics Conference, Bergen (2024)
+- **Fellow of the Higher Education Academy** (FHEA, 2026)
 - **Elected Policy Council Member**, International System Dynamics Society (2026–2028)
 - **Programme Co-Chair**, International System Dynamics Conference 2028, London
 - **Co-Lead**, [Environment and Natural Resource Management (ENRM) Special Interest Group](https://systemdynamics.org/special-interest-groups/environmental/), International System Dynamics Society · [Event recordings](https://www.youtube.com/playlist?list=PLWTEBISypYFvYNnlXCdg-sc6zlz8kOIAt)
 - **Conference Co-Chair**, Environment Track, International System Dynamics Conference (2025 & 2026)
 - **Co-Editor**, Springer special issue on Systems Thinking and the SDGs, *Systemic Practice and Action Research* (2025–)
 - **Programme Committee Member**, [Winter Simulation Conference 2026](https://www.wintersim.org/), System Dynamics Track
-- **Best Poster Award**, International System Dynamics Conference, Bergen (2024)
 - **Peer reviewer** for over 10 international journals including *Nature Cities*, *Buildings & Cities*, *System Dynamics Review*, *BMC Health Services Research*, and *Cities & Health*
 
 ## Recent Publications
@@ -213,7 +213,7 @@ Anna Pagani, Nici Zimmermann, Alex Macmillan, **Ke Zhou**, Michael Davies
 **[Sustaining Attention to Sustainability, Health, and Well-Being in Urban Regeneration](https://journals.sagepub.com/doi/full/10.1177/10860266241236972)** (2024)
 *Organization & Environment*
 
-**Ke Zhou**, Elanor Warwick, Marcella Ucci, Mike Davies, Nici Zimmermann
+**Ke Zhou**, Elanor Warwick, Marcella Ucci, Michael Davies, Nici Zimmermann
 
 **Key finding:** Organisations pursuing both market and social missions systematically shift attention toward short-term financial pressures, as part of paradoxical tensions that undermine long-term health and sustainability commitments.
   </div>
@@ -251,7 +251,7 @@ Anna Pagani, Nici Zimmermann, Alex Macmillan, **Ke Zhou**, Michael Davies
 **[Evidence-informed urban health and sustainability governance in two Chinese cities](https://journal-buildingscities.org/articles/10.5334/bc.90)** (2021)
 *Buildings & Cities*
 
-Helen Pineo, Melanie Crane, **Ke Zhou**, Nici Zimmermann, Yanlin Niu, ... Michael Davies
+Helen Pineo, **Ke Zhou**, Yanlin Niu, Joanna Hale, Catherine Willan, Melanie Crane, Nici Zimmermann, Susan Michie, Qiyong Liu, Michael Davies
 
 **Key finding:** Local evidence exists but diverges across governance levels, limiting the uptake of urban health and sustainability decisions.
   </div>
@@ -492,7 +492,7 @@ I teach systems thinking, sustainability governance, and participatory research 
 - **Digital Innovation: Collaborative Practice (BIDI0002)** (Mar 2025, 2 hours): Co-Guest Lecturer on *Case Studies of Digital Tools in Action* (module lead: Dr. Andrew Mitchell). Postgraduate: MSc Digital Innovation Built Asset Management, UCL.
 - **Systems Thinking and System Dynamics (BENV0047)** (Mar 2025, 3 hours): Co-Guest Lecturer on *Constructing Causal Loop Diagrams from Texts* (module lead: Prof. Nici Zimmermann). Postgraduate: MSc Environmental Design and Engineering, UCL.
 - **Managing ESG (Environmental, Social and Governance) (SMM916)** (Nov 2024, 3 hours): Co-Guest Lecturer on *Energy, World and Climate Dynamics through En-ROADS Climate Simulation* (module lead: Dr. Daniel Beunza). Postgraduate: MSc Management, Bayes Business School, City University of London.
-- **Behavioral Operational Research and System Dynamics** (Jul 2024, 3 hours): Teaching Assistant providing training support (module lead: Prof. Marin Kunc). Short course, University of Southampton.
+- **Behavioral Operational Research and System Dynamics** (Jul 2024, 3 hours): Teaching Assistant providing training support (module lead: Prof. Martin Kunc). Short course, University of Southampton.
 - **NIHR School of Public Health Research Annual Meeting** (May 2024, 2 hours): Guest Trainer on *Systems Analysis for Managing Grand Challenges*. National Institute for Health and Care Research, Birmingham, UK.
 
 <div class="media-center">
@@ -508,7 +508,7 @@ I teach systems thinking, sustainability governance, and participatory research 
 - (2024) **Primary supervisor**. MSc Health, Wellbeing and Sustainable Buildings. Student: Junsheng Zhou. Dissertation: *Systems Thinking in Urban Regeneration: Exploring Health and Well-being Impacts*. Result: Pass.
 - (2020) **Secondary supervisor**. MSc Health, Wellbeing and Sustainable Buildings. Student: Hanting Liu. Dissertation: *Health and Wellbeing in New Developments: A Case Study of Linked Hybrid in China*. **Result: Distinction**.
 
-## Undergraduate Supervision (2024–2025)
+## Undergraduate Supervision (2025–now)
 
 **Primary Supervisor**, University College London
 
@@ -524,5 +524,5 @@ I teach systems thinking, sustainability governance, and participatory research 
 
 ---
 
-*Website updated October 2026*
+*Website updated November 2026*
 
