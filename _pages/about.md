@@ -10,15 +10,11 @@ redirect_from:
 
 # About Me
 
-I am a senior systems scientist at UCL Bartlett. My research uses systems thinking and facilitated modelling to identify the co-benefits, trade-offs, and leverage points of net-zero policy, with a focus on climate-health equity, water governance, and urban regeneration. I combine participatory modelling with system dynamics simulation to surface leverage points that decision-makers can act on. 
+I am a senior systems scientist at UCL Bartlett. I work on the system boundaries of decisions in net zero, housing and health. I use participatory modelling and dynamic simulations to support decision makers, and work with housing associations and policymakers across the UK, at local, regional and national scales. My research uses systems thinking and facilitated modelling to identify the co-benefits, trade-offs, and leverage points of net-zero policy, with a focus on climate-health equity, water governance, and urban regeneration.
 
-## What I Am Working On
+## Current Work
 
-I am currently writing on following topics and welcome chats with anyone working in these areas.
-
-- Net zero housing, fuel poverty, and health equity
-- System boundaries and building confidence in large systems maps use across scales
-- Advanced methods such as machine learning and network analysis for environmental health equity
+I am currently working on system boundaries and confidence in large systems maps, fuel poverty and health equity in net zero housing, and computational network analysis for environmental health equity. I welcome chats with anyone working in these areas.
 
 ## Recognition & Leadership
 - **Fellow of the Higher Education Academy** (FHEA, 2026)
@@ -35,16 +31,16 @@ I am currently writing on following topics and welcome chats with anyone working
 
 ## Recent Publications
 
-**Environment, Health and Equity:** Who bears the health burden of environmental conditions and climate policy? Recent publications: [Zhou et al., 2026, preprint under review at *Global Environmental Change*](https://doi.org/10.2139/ssrn.7442468); [Aletta, Zhou et al., 2025, *npj Acoustics*](https://www.nature.com/articles/s44384-025-00003-y); [Ferguson, Zhou et al., 2021, *Buildings & Cities*](https://journal-buildingscities.org/articles/10.5334/bc.100)
+**Health and Equity:** Who bears the health burden of environmental conditions and climate policy? Recent publications: [Zhou et al., 2026, preprint under review at *Global Environmental Change*](https://doi.org/10.2139/ssrn.7442468); [Aletta, Zhou et al., 2025, *npj Acoustics*](https://www.nature.com/articles/s44384-025-00003-y); [Ferguson, Zhou et al., 2021, *Buildings & Cities*](https://journal-buildingscities.org/articles/10.5334/bc.100)
 
-**Sustainability Governance and Decision-Making:** Why do sustainability commitments erode, and how can governance be redesigned? Recent publications: [Zhou et al., 2025, *Journal of Cleaner Production*](https://www.sciencedirect.com/science/article/pii/S0959652625010054); [Zhou et al., 2024, *Organization & Environment*](https://journals.sagepub.com/doi/full/10.1177/10860266241236972); [Zhou et al., 2022, *EURO Journal on Decision Processes*](https://www.sciencedirect.com/science/article/pii/S2193943822000061)
+**System Boundaries:** Why do sustainability commitments erode, and how can governance be redesigned? Recent publications: Zhou, Pluchinotta & Zimmermann, *European Journal of Operational Research* (revise and resubmit); [Zhou et al., 2025, *Journal of Cleaner Production*](https://www.sciencedirect.com/science/article/pii/S0959652625010054); [Zhou et al., 2024, *Organization & Environment*](https://journals.sagepub.com/doi/full/10.1177/10860266241236972); [Zhou et al., 2022, *EURO Journal on Decision Processes*](https://www.sciencedirect.com/science/article/pii/S2193943822000061)
 
-**Participatory Systems Methods:** How do we make complex systems visible and actionable for decision-makers? Recent publications: [Pluchinotta, Zhou et al., 2024, *System Dynamics Review*](https://onlinelibrary.wiley.com/doi/10.1002/sdr.1770); [Pluchinotta, Zhou et al., 2024, *Journal of Environmental Management*](https://www.sciencedirect.com/science/article/pii/S0301479724000963)
+**Participatory Methods:** How do we make complex systems visible and actionable for decision-makers? Recent publications: [Pluchinotta, Zhou et al., 2024, *System Dynamics Review*](https://onlinelibrary.wiley.com/doi/10.1002/sdr.1770); [Pluchinotta, Zhou et al., 2024, *Journal of Environmental Management*](https://www.sciencedirect.com/science/article/pii/S0301479724000963)
 
 ---
 # Publications 
 
-## Environment, Health and Equity
+## Health and Equity
 
 *Who bears the health burden of environmental conditions and climate policy? These papers trace how net zero policy, air pollution, soundscape, and housing shape health, and how those effects fall unequally across communities.*
 
@@ -158,9 +154,14 @@ Lauren Ferguson, Jonathon Taylor, **Ke Zhou**, et al.
   </div>
 </div>
 
-## Sustainability Governance and Decision-Making
+## System Boundaries
 
 *Why do sustainability commitments erode, and how can governance be redesigned? These papers examine how organisations and policy-makers decide under competing pressures, across housing, urban regeneration, water, and urban health governance, working with housing associations, water organisations, and local government.*
+
+**Cognition and Emotion in System Boundary Structuring and Marginalization**
+*European Journal of Operational Research* · Revise and resubmit
+
+**Ke Zhou**, Irene Pluchinotta, Nici Zimmermann
 
 <div class="paper-box">
   <div class="paper-box-image">
@@ -256,7 +257,7 @@ Helen Pineo, Melanie Crane, **Ke Zhou**, Nici Zimmermann, Yanlin Niu, ... Michae
   </div>
 </div>
 
-## Participatory Systems Methods
+## Participatory Methods
 
 *How do we think about and advance the role of models in supporting decisions? These papers develop and enhance participatory methods, quantification frameworks, and systems mapping approaches to develop useful models.*
 
