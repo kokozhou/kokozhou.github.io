@@ -488,11 +488,11 @@ I teach systems thinking, sustainability governance, and participatory research 
 
 - **Carbon Neutral Economics** (Apr 2025, 2 hours): Guest Lecturer on *Advancements in UK's Net Zero Policies* (module lead: Prof. Yao Jian). Postgraduate: College of Carbon Neutrality Future Technology, Sichuan University, China.
 - **[Systems Thinking and Participatory Approaches for Sustainability (BENV0162)](https://www.ucl.ac.uk/module-catalogue/modules/systems-thinking-and-participatory-approaches-for-sustainability-BENV0162)** (Jan–Mar 2025 and 2026): Teaching Fellow. Designed and delivered original content for 5 teaching sessions of this new undergraduate module (module lead: Dr. Irene Pluchinotta) as part of the [BSc Sustainable Built Environments, Energy and Resources](https://www.ucl.ac.uk/prospective-students/undergraduate/degrees/sustainable-built-environments-energy-and-resources-bsc#tab2-year2). Classes included: *Transdisciplinary Research Toolkit*, *Participatory Causal Loop Diagram Development*, *Modeling and System Scenarios: Population and Natural Resources*, and *Systems Mapping: Strategies, Examples, and Software*. University College London.
-- **[Health and Wellbeing in Cities: Theory and Practice (BENV0056)](https://www.ucl.ac.uk/module-catalogue/modules/healthy-cities-theory-and-action-BENV0056)** (Mar 2025 & 2026, 2 hours): Guest Lecturer on *Climate Change Adaptation, Mitigation, and Health* (module lead: Dr. Gemma Moore). Postgraduate: MSc Health, Wellbeing and Sustainable Buildings, UCL.
+- **[Health and Wellbeing in Cities: Theory and Practice (BENV0056)](https://www.ucl.ac.uk/module-catalogue/modules/healthy-cities-theory-and-action-BENV0056)** (2019–2026, 2 hours/year): Recurring Guest Lecturer. Recent topic: *Climate Change Adaptation, Mitigation, and Health*; earlier topic (2019–2021): *Complexity of Decision-making in Urban Regeneration* (module lead: Dr. Gemma Moore), with a session built around the Financial Times Climate Game, in which students balance economic, social and climate goals. Postgraduate: MSc Health, Wellbeing and Sustainable Buildings, UCL.
 - **Digital Innovation: Collaborative Practice (BIDI0002)** (Mar 2025, 2 hours): Co-Guest Lecturer on *Case Studies of Digital Tools in Action* (module lead: Dr. Andrew Mitchell). Postgraduate: MSc Digital Innovation Built Asset Management, UCL.
-- **Systems Thinking and System Dynamics (BENV0047)** (Mar 2025, 3 hours): Co-Guest Lecturer on *Constructing Causal Loop Diagrams from Texts* (module lead: Prof. Nici Zimmermann). Postgraduate: MSc Environmental Design and Engineering, UCL.
-- **Managing ESG (Environmental, Social and Governance) (SMM916)** (Nov 2024, 3 hours): Co-Guest Lecturer on *Energy, World and Climate Dynamics through En-ROADS Climate Simulation* (module lead: Dr. Daniel Beunza). Postgraduate: MSc Management, Bayes Business School, City University of London.
-- **Behavioral Operational Research and System Dynamics** (Jul 2024, 3 hours): Teaching Assistant providing training support (module lead: Prof. Martin Kunc). Short course, University of Southampton.
+- **Systems Thinking and System Dynamics (BENV0047)** (2019–2025, 3 hours/year): Recurring Guest Lecturer. Recent topic: *Constructing Causal Loop Diagrams from Texts*; earlier topic (2019–2021): *Small Models Dynamics Modelling* (module lead: Prof. Nici Zimmermann). Postgraduate: MSc Environmental Design and Engineering, UCL.
+- **Managing ESG (Environmental, Social and Governance) (SMM916)** (Nov 2024, 3 hours): Co-Guest Lecturer on *Energy, World and Climate Dynamics through En-ROADS Climate Simulation* (module lead: Dr. Daniel Beunza), using En-ROADS, an interactive climate policy simulator. Postgraduate: MSc Management, Bayes Business School, City St George's, University of London.
+- **Behavioural Operational Research and System Dynamics** (Jul 2024, 3 hours): Teaching Assistant (module lead: Prof. Martin Kunc). Doctoral training, University of Southampton.
 - **NIHR School of Public Health Research Annual Meeting** (May 2024, 2 hours): Guest Trainer on *Systems Analysis for Managing Grand Challenges*. National Institute for Health and Care Research, Birmingham, UK.
 
 <div class="media-center">
@@ -503,7 +503,7 @@ I teach systems thinking, sustainability governance, and participatory research 
 
 **Primary/Secondary Supervisor**, University College London
 
-- (2026) **Primary supervisor**. MSc Environmental Design and Engineering. Student: Molly Behling. Dissertation: *Rethinking Stadium Design: AI‑Supported Approaches to Overheating and Ventilation for Women Athletes*. Result: Distinction. 
+- (2026) **Primary supervisor**. MSc Environmental Design and Engineering. Student: Molly Behling. Dissertation: *Rethinking Stadium Design: AI‑Supported Approaches to Overheating and Ventilation for Women Athletes*. Result: Pass. 
 - (2025) **Primary supervisor**. MSc Environmental Design and Engineering. Student: Jiarui Ma. Dissertation: *Health and Wellbeing in Net Zero Transitions*. **Result: Distinction**. 
 - (2024) **Primary supervisor**. MSc Health, Wellbeing and Sustainable Buildings. Student: Junsheng Zhou. Dissertation: *Systems Thinking in Urban Regeneration: Exploring Health and Well-being Impacts*. Result: Pass.
 - (2020) **Secondary supervisor**. MSc Health, Wellbeing and Sustainable Buildings. Student: Hanting Liu. Dissertation: *Health and Wellbeing in New Developments: A Case Study of Linked Hybrid in China*. **Result: Distinction**.
@@ -512,14 +512,12 @@ I teach systems thinking, sustainability governance, and participatory research 
 
 **Primary Supervisor**, University College London
 
-- (2026) **Primary supervisor**. BSc/MEng Sustainable Built Environments, Energy and Resources Dissertation. Student: Jiexi Wang. Dissertation: *A Systems Thinking Analysis of Transport Poverty in Outer London: Pathways and Stakeholder Networks in Cycle Enfield.*
-- (2025) BASc Arts and Science Programme. Student: Kelvin Pan. Dissertation: *The impacts of urban regeneration and gentrification: A comparative study of London and Hong Kong*. Result: Pass.
+- (2026) **Primary supervisor**. BSc Sustainable Built Environments, Energy and Resources. Student: Jiexi Wang. Dissertation: *A Systems Thinking Analysis of Transport Poverty in Outer London: Pathways and Stakeholder Networks in Cycle Enfield*. In progress.
+- (2025) BASc Arts and Sciences. Student: Kelvin Pan. Dissertation: *The impacts of urban regeneration and gentrification: A comparative study of London and Hong Kong*. Result: Pass.
 
 ## Earlier Teaching (2017–2021)
 
-- **Systems Thinking and System Dynamics (BENV0047)** (Mar 2019–2021, 3 hours/year): Co-Instructor on *Small Models Dynamics Modelling* (module lead: Prof. Nici Zimmermann). Postgraduate: MSc Environmental Design and Engineering, UCL.
-- **Health and Wellbeing in Cities: Theory and Practice (BENV0056)** (Mar 2019–2021, 2 hours/year): Co-Instructor on *Complexity of Decision-making in Urban Regeneration* (module lead: Dr. Gemma Moore). Postgraduate: MSc Health, Wellbeing and Sustainable Buildings, UCL.
-- **Orientation Training** (2019–2021, two weeks/year: one week of teaching, one week of tutor-supported group projects; 10 teaching hours/year): Co-Instructor on *Systems Thinking and Mapping* (module lead: Dr. Pakhee Kumar). Postgraduate: Institute for Sustainable Heritage, UCL.
+- **Orientation Training** (2019–2021, two weeks/year: one week of teaching, one week of tutor-supported group projects; 10 teaching hours/year): Co-developer and Tutor on *Systems Thinking and Mapping* (module lead: Dr. Pakhee Kumar). Postgraduate: Institute for Sustainable Heritage, UCL.
 - **MSc Health, Wellbeing and Sustainable Buildings** (2019–2021, 20 hours/year): Teaching Assistant for coursework marking (module lead: Helen Pineo). UCL.
 
 ---
