@@ -10,7 +10,7 @@ redirect_from:
 
 # About Me
 
-I am a senior systems scientist at UCL Bartlett. I work on the system boundaries of decisions in net zero, housing and health. I use participatory modelling and dynamic simulations to support decision makers, and work with housing associations and policymakers across the UK, at local, regional and national scales. My research uses systems thinking and facilitated modelling to identify the co-benefits, trade-offs, and leverage points of net-zero policy, with a focus on climate-health equity, water governance, and urban regeneration. Partners include the Climate Change Committee, the Department for Energy Security and Net Zero, and the Greater Manchester Combined Authority.
+I am a senior systems scientist at UCL Bartlett. The main focus of my research is on the health and equity trade-offs of climate action. I develop dynamic simulations of environmental initiatives, with an emphasis on participatory modelling, working directly with national government, local authorities and housing associations. Applications range from national net zero policy to urban regeneration and housing energy retrofit.
 
 ## Current Work
 
