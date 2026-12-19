@@ -31,18 +31,18 @@ I am currently working on system boundaries and confidence in large systems maps
 
 ## Recent Publications
 
-**Health and Equity:** Who bears the health burden of environmental conditions and climate policy? Recent publications: [Zhou et al., 2026, preprint under review at *Global Environmental Change*](https://doi.org/10.2139/ssrn.7442468); [Aletta, Zhou et al., 2025, *npj Acoustics*](https://www.nature.com/articles/s44384-025-00003-y); [Ferguson, Zhou et al., 2021, *Buildings & Cities*](https://journal-buildingscities.org/articles/10.5334/bc.100)
+**Health and Equity:** The goal of this work is to understand the effects of housing improvement and climate policy on health and equity. Recent publications: [Zhou et al., 2026, preprint under review at *Global Environmental Change*](https://doi.org/10.2139/ssrn.7442468); [Aletta, Zhou et al., 2025, *npj Acoustics*](https://www.nature.com/articles/s44384-025-00003-y); [Ferguson, Zhou et al., 2021, *Buildings & Cities*](https://journal-buildingscities.org/articles/10.5334/bc.100)
 
-**System Boundaries:** Why do sustainability commitments erode, and how can governance be redesigned? Recent publications: Zhou, Pluchinotta & Zimmermann, *European Journal of Operational Research* (revise and resubmit); [Zhou et al., 2025, *Journal of Cleaner Production*](https://www.sciencedirect.com/science/article/pii/S0959652625010054); [Zhou et al., 2024, *Organization & Environment*](https://journals.sagepub.com/doi/full/10.1177/10860266241236972); [Zhou et al., 2022, *EURO Journal on Decision Processes*](https://www.sciencedirect.com/science/article/pii/S2193943822000061)
+**System Boundaries:** The goal of this work is to identify interconnections between sectors and support organisations in working across boundaries. Recent publications: Zhou, Pluchinotta & Zimmermann, *European Journal of Operational Research* (revise and resubmit); [Zhou et al., 2025, *Journal of Cleaner Production*](https://www.sciencedirect.com/science/article/pii/S0959652625010054); [Zhou et al., 2024, *Organization & Environment*](https://journals.sagepub.com/doi/full/10.1177/10860266241236972); [Zhou et al., 2022, *EURO Journal on Decision Processes*](https://www.sciencedirect.com/science/article/pii/S2193943822000061)
 
-**Participatory Methods:** How do we make complex systems visible and actionable for decision-makers? Recent publications: [Pluchinotta, Zhou et al., 2024, *System Dynamics Review*](https://onlinelibrary.wiley.com/doi/10.1002/sdr.1770); [Pluchinotta, Zhou et al., 2024, *Journal of Environmental Management*](https://www.sciencedirect.com/science/article/pii/S0301479724000963)
+**Participatory Modelling:** The goal of this work is to support decision makers in addressing trade-offs and co-benefits through simulation models. Recent publications: [Pluchinotta, Zhou et al., 2024, *System Dynamics Review*](https://onlinelibrary.wiley.com/doi/10.1002/sdr.1770); [Pluchinotta, Zhou et al., 2024, *Journal of Environmental Management*](https://www.sciencedirect.com/science/article/pii/S0301479724000963)
 
 ---
 # Publications 
 
 ## Health and Equity
 
-*Who bears the health burden of environmental conditions and climate policy? These papers trace how net zero policy, air pollution, soundscape, and housing shape health, and how those effects fall unequally across communities.*
+*The goal of this work is to understand the effects of housing improvement and climate policy on health and equity. These papers trace how net zero policy, air pollution, soundscape, and housing shape health, and how those effects fall unequally across communities.*
 
 <div class="paper-box">
   <div class="paper-box-image">
@@ -156,7 +156,7 @@ Lauren Ferguson, Jonathon Taylor, **Ke Zhou**, et al.
 
 ## System Boundaries
 
-*Why do sustainability commitments erode, and how can governance be redesigned? These papers examine how organisations and policy-makers decide under competing pressures, across housing, urban regeneration, water, and urban health governance, working with housing associations, water organisations, and local government.*
+*The goal of this work is to identify interconnections between sectors and support organisations in working across boundaries. These papers examine how organisations and policy-makers decide under competing pressures, across housing, urban regeneration, water, and urban health governance, working with housing associations, water organisations, and local government.*
 
 **Cognition and Emotion in System Boundary Structuring and Marginalization**
 *European Journal of Operational Research* · Revise and resubmit
@@ -257,9 +257,9 @@ Helen Pineo, **Ke Zhou**, Yanlin Niu, Joanna Hale, Catherine Willan, Melanie Cra
   </div>
 </div>
 
-## Participatory Methods
+## Participatory Modelling
 
-*How do we think about and advance the role of models in supporting decisions? These papers develop and enhance participatory methods, quantification frameworks, and systems mapping approaches to develop useful models.*
+*The goal of this work is to support decision makers in addressing trade-offs and co-benefits through simulation models. These papers develop and enhance participatory methods, quantification frameworks, and systems mapping approaches to develop useful models.*
 
 <div class="paper-box">
   <div class="paper-box-image">
