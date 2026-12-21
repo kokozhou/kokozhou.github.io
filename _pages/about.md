@@ -10,7 +10,7 @@ redirect_from:
 
 # About Me
 
-I am a senior systems scientist at UCL Bartlett. The main focus of my research is on the health and equity trade-offs of climate action. I develop dynamic simulations of environmental initiatives, with an emphasis on participatory modelling, working directly with national government, local authorities and housing associations. Applications range from national net zero policy to urban regeneration and housing energy retrofit.
+I am a senior systems scientist at UCL Bartlett. The main focus of my research is on the health and equity trade-offs and tensions in climate and environmental action. I develop dynamic simulations of environmental initiatives, with an emphasis on participatory modelling to work across sectors and scales, and collaborate directly with national government, local authorities and housing associations. Applications range from national net zero policy to urban regeneration, housing energy retrofit, and water and acoustic environments. I was trained in social work and system dynamics at the Brown School, Washington University in St. Louis, and hold a PhD in Urban Environment Decision Making from UCL.
 
 ## Current Work
 
