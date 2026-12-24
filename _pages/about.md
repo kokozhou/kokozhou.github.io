@@ -179,7 +179,7 @@ Lauren Ferguson, Jonathon Taylor, **Ke Zhou**, et al.
 
 [Project Details & Highlights →](https://www.ucl.ac.uk/bartlett/research-projects/2024/apr/virtual-decision-rooms-water-neutral-urban-planning-ventura)
 
-**Impact:** Systems thinking maps incorporated into Greater Manchester's statutory Integrated Water Management Plan (2023). Collaboration with Imperial College London's water engineering group.
+**Impact:** Systems thinking maps incorporated into Greater Manchester's Integrated Water Management Plan (2023). Collaboration with Imperial College London's water engineering group.
   </div>
 </div>
 
